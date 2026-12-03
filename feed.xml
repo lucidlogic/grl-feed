@@ -7,7 +7,7 @@
   <description>Articles from around the web that Gareth saved to read later, read aloud. A private-ish personal show.</description>
   <language>en</language>
   <copyright>Article text belongs to the original authors. Read aloud for personal use.</copyright>
-  <lastBuildDate>Thu, 03 Dec 2026 07:10:16 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 07:17:40 +0000</lastBuildDate>
   <generator>podcast.py</generator>
   <image><url>https://lucidlogic.github.io/grl-feed/cover.jpg</url><title>Gareth's Reading List</title><link>https://lucidlogic.github.io/grl-feed/</link></image>
   <itunes:author>Gareth Edwards</itunes:author>
@@ -17,6 +17,20 @@
   <itunes:image href="https://lucidlogic.github.io/grl-feed/cover.jpg"/>
   <itunes:owner><itunes:name>Gareth Edwards</itunes:name><itunes:email>garrethedwards@gmail.com</itunes:email></itunes:owner>
   <itunes:category text="Society &amp; Culture"><itunes:category text="Personal Journals"/></itunes:category>
+  <item>
+    <title>The Moat is Sinking</title>
+    <description>Read aloud from sharamp.com. Original article: https://sharamp.com/personal/moat/</description>
+    <link>https://sharamp.com/personal/moat/</link>
+    <guid isPermaLink="false">c8672a4a5abe0b8b3b3de60247fb1c1501df91ee</guid>
+    <pubDate>Thu, 03 Dec 2026 09:16:30 +0200</pubDate>
+    <enclosure url="https://lucidlogic.github.io/grl-feed/episodes/20261203-the-moat-is-sinking-c8672a.mp3" length="1589623" type="audio/mpeg"/>
+    <itunes:title>The Moat is Sinking</itunes:title>
+    <itunes:author>sharamp.com</itunes:author>
+    <itunes:summary>Read aloud from sharamp.com. Original article: https://sharamp.com/personal/moat/</itunes:summary>
+    <itunes:duration>00:03:15</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
     <title>The Need to Read</title>
     <description>Read aloud from paulgraham.com. Original article: https://paulgraham.com/read.html</description>
