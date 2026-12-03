@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+  <title>Gareth's Reading List</title>
+  <link>https://lucidlogic.github.io/grl-feed/</link>
+  <atom:link href="https://lucidlogic.github.io/grl-feed/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Articles from around the web that Gareth saved to read later, read aloud. A private-ish personal show.</description>
+  <language>en</language>
+  <copyright>Article text belongs to the original authors. Read aloud for personal use.</copyright>
+  <lastBuildDate>Thu, 03 Dec 2026 05:21:06 +0000</lastBuildDate>
+  <generator>podcast.py</generator>
+  <image><url>https://lucidlogic.github.io/grl-feed/cover.jpg</url><title>Gareth's Reading List</title><link>https://lucidlogic.github.io/grl-feed/</link></image>
+  <itunes:author>Gareth Edwards</itunes:author>
+  <itunes:summary>Articles from around the web that Gareth saved to read later, read aloud. A private-ish personal show.</itunes:summary>
+  <itunes:type>episodic</itunes:type>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:image href="https://lucidlogic.github.io/grl-feed/cover.jpg"/>
+  <itunes:owner><itunes:name>Gareth Edwards</itunes:name><itunes:email>REPLACE_ME@example.com</itunes:email></itunes:owner>
+  <itunes:category text="Society &amp; Culture"><itunes:category text="Personal Journals"/></itunes:category>
+  <item>
+    <title>The Need to Read</title>
+    <description>Read aloud from paulgraham.com. Original article: https://paulgraham.com/read.html</description>
+    <link>https://paulgraham.com/read.html</link>
+    <guid isPermaLink="false">44c2c4776153d79287f161b2f52af453c606b924</guid>
+    <pubDate>Thu, 03 Dec 2026 07:08:51 +0200</pubDate>
+    <enclosure url="https://lucidlogic.github.io/grl-feed/episodes/20261203-the-need-to-read-44c2c4.mp3" length="1325835" type="audio/mpeg"/>
+    <itunes:title>The Need to Read</itunes:title>
+    <itunes:author>paulgraham.com</itunes:author>
+    <itunes:summary>Read aloud from paulgraham.com. Original article: https://paulgraham.com/read.html</itunes:summary>
+    <itunes:duration>00:02:42</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+</channel>
+</rss>
